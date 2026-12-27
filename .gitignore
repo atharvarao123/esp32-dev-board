@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+._*
+
+# KiCad temporary, lock, and local state files
+~*.lck
+*.lck
+*.kicad_prl
+*.bak
+*.000
+*.bck
+fp-info-cache
+*-backups/
+.history/
+_autosave-*
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_pro-bak
+*.net
+*.xml
